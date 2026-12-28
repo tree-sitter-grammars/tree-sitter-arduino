@@ -1,6 +1,7 @@
 LANGUAGE_NAME := tree-sitter-arduino
 HOMEPAGE_URL := https://github.com/tree-sitter-grammars/tree-sitter-arduino
 VERSION := 0.25.0
+DESCRIPTION := Arduino grammar for tree-sitter
 
 # repository
 SRC_DIR := src
